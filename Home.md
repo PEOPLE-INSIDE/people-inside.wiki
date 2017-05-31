@@ -1,6 +1,6 @@
 <br>
 <p align="center">
-  <img src="https://github.com/PEOPLE-INSIDE/people-inside/blob/master/projects/img/pi_logo.png?raw=true"/><br><br>
+  <img src="projects/img/pi_logo.png"/><br><br>
 A real-time people counting system using ultrasonic sensors<br>
  <a href="https://github.com/PEOPLE-INSIDE/people-inside"><strong>Visit PEOPLE INSIDE &raquo;</strong></a>
 <br><br><br>
@@ -11,7 +11,7 @@ A real-time people counting system using ultrasonic sensors<br>
 [![MIT LICENSE](https://img.shields.io/packagist/l/doctrine/orm.svg?maxAge=2592000)](#)
 
 ## Table of contents
-<b>1.</b> [PEOPLE INSIDE](#people-inside)
+<b>1.</b> [PEOPLE INSIDE](/1.-PEOPLE-INSIDE)
    - [About](#people-inside)
    - [Purpose](#our-purpose)
    - [Quick Start](#quick-start)  
