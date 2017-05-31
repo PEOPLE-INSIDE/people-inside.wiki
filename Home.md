@@ -13,7 +13,7 @@ A real-time people counting system using ultrasonic sensors<br>
 ## Table of contents
 <b>1.</b> [PEOPLE INSIDE](https://github.com/PEOPLE-INSIDE/people-inside/wiki/1.-PEOPLE-INSIDE)
    - [About](#people-inside)
-   - [Purpose](#our-purpose)
+   - [Purpose](https://github.com/PEOPLE-INSIDE/people-inside/wiki/1.-PEOPLE-INSIDE#our-purpose)
    - [Quick Start](#quick-start)  
 
 <b>2.</b> [Getting Started](#getting-started)
