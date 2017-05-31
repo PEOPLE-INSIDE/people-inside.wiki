@@ -11,7 +11,7 @@ A real-time people counting system using ultrasonic sensors<br>
 [![MIT LICENSE](https://img.shields.io/packagist/l/doctrine/orm.svg?maxAge=2592000)](#)
 
 ## Table of contents
-<b>1.</b> [PEOPLE INSIDE](/1.-PEOPLE-INSIDE)
+<b>1.</b> [PEOPLE INSIDE](https://github.com/PEOPLE-INSIDE/people-inside/wiki/1.-PEOPLE-INSIDE)
    - [About](#people-inside)
    - [Purpose](#our-purpose)
    - [Quick Start](#quick-start)  
