@@ -12,28 +12,28 @@ A real-time people counting system using ultrasonic sensors<br>
 
 ## Table of contents
 <b>1.</b> [PEOPLE INSIDE](https://github.com/PEOPLE-INSIDE/people-inside/wiki/1.-PEOPLE-INSIDE)
-   - [About](#people-inside)
+   - [About](https://github.com/PEOPLE-INSIDE/people-inside/wiki/1.-PEOPLE-INSIDE)
    - [Purpose](https://github.com/PEOPLE-INSIDE/people-inside/wiki/1.-PEOPLE-INSIDE#our-purpose)
-   - [Quick Start](#quick-start)  
+   - [Quick Start](https://github.com/PEOPLE-INSIDE/people-inside/wiki/1.-PEOPLE-INSIDE#quick-start)  
 
-<b>2.</b> [Getting Started](#getting-started)
-   - [Installation Environment](#installation-environment)
-   - [3D Printed Chassis](#3d-printed-chassis)
-   - [Basic Principle](#basic-principle)  
+<b>2.</b> [Getting Started](https://github.com/PEOPLE-INSIDE/people-inside/wiki/2.-Getting-Started)
+   - [Installation Environment](https://github.com/PEOPLE-INSIDE/people-inside/wiki/2.-Getting-Started#installation-environment)
+   - [3D Printed Chassis](https://github.com/PEOPLE-INSIDE/people-inside/wiki/2.-Getting-Started#3d-chassis-model)
+   - [Basic Principle](https://github.com/PEOPLE-INSIDE/people-inside/wiki/2.-Getting-Started#basic-principle)  
 
-<b>3.</b> [How To Use](#how-to-use)
-   - [Classifiaction Algorithm](#classifiaction-algorithm)
-   - [Random Forest](#random-forest)  
+<b>3.</b> [How To Use](https://github.com/PEOPLE-INSIDE/people-inside/wiki/3.-How-To-Use)
+   - [Classifiaction Algorithm](https://github.com/PEOPLE-INSIDE/people-inside/wiki/3.-How-To-Use#classifiaction-algorithm)
+   - [Random Forest](https://github.com/PEOPLE-INSIDE/people-inside/wiki/3.-How-To-Use#random-forest)  
 
-<b>4.</b> [Performance](#performance)  
+<b>4.</b> [Performance](https://github.com/PEOPLE-INSIDE/people-inside/wiki/4.-Performance)  
 
-<b>5.</b> [Components](#hardware)
-   - [Hardware](#hardware)
-   - [Software](#software)
-   - [Open Source](#open-source)  
+<b>5.</b> [Components](https://github.com/PEOPLE-INSIDE/people-inside/wiki/5.-Components)
+   - [Hardware](https://github.com/PEOPLE-INSIDE/people-inside/wiki/5.-Components#hardware)
+   - [Software](https://github.com/PEOPLE-INSIDE/people-inside/wiki/5.-Components#software)
+   - [Open Source](https://github.com/PEOPLE-INSIDE/people-inside/wiki/5.-Components#open-source)  
 
-<b>6.</b> [Developers](#developers)  
+<b>6.</b> [Developers](https://github.com/PEOPLE-INSIDE/people-inside/wiki/6.-Developers)  
 
-<b>7.</b> [Paper](#paper)  
+<b>7.</b> [Paper](https://github.com/PEOPLE-INSIDE/people-inside/wiki/7.-Paper)  
 
-<b>8.</b> [License](#license) 
+<b>8.</b> [License](https://github.com/PEOPLE-INSIDE/people-inside/wiki/8.-Lincense) 
